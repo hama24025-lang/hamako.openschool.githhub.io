@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浜田高校 秋のオープンスクール</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&family=Noto+Sans+JP:wght@400;700;900&display=swap');
+        body {
+            font-family: 'Mochiy Pop P One', 'Noto Sans JP', sans-serif;
+            background-color: #fce4ec; /* 薄いピンクの背景 */
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 1s ease-out;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-bounce-subtle {
+            animation: bounceSubtle 2s infinite;
+        }
+        @keyframes bounceSubtle {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-5px);
+            }
+        }
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        h1 {
+            font-family: 'Mochiy Pop P One', sans-serif; /* タイトルは可愛く */
+        }
+        h2 {
+            font-family: 'Noto Sans JP', sans-serif; /* 見出しは読みやすさを優先 */
+        }
+    </style>
+</head>
+<body class="bg-pink-50 min-h-screen flex flex-col items-center justify-center p-4 sm:p-8">
+
+    <div class="max-w-4xl w-full bg-white rounded-3xl shadow-2xl overflow-hidden animate-fade-in-up">
+        <div class="p-6 sm:p-10 text-center">
+            <h1 class="text-4xl sm:text-6xl font-extrabold text-gradient bg-gradient-to-r from-purple-400 to-pink-400 leading-tight mb-4 tracking-tight">
+                浜田高校<br class="sm:hidden">秋のオープンスクール
+            </h1>
+            <p class="text-2xl sm:text-3xl font-bold text-gray-700 mb-8">
+                2025年10月4日(土)
+            </p>
+        </div>
+
+        <div class="p-6 sm:p-10 text-center">
+            <div class="flex flex-col sm:flex-row items-center justify-between bg-purple-50 p-6 sm:p-8 rounded-2xl mb-8 border border-purple-200">
+                <div class="sm:w-3/4 mb-4 sm:mb-0">
+                    <p class="text-lg sm:text-xl text-gray-800 leading-relaxed mb-4">
+                        浜田高校に興味がある中学生の皆さん、こんにちは！<br>
+                        この秋、浜高の魅力を体験できる特別なイベントを開催します。
+                    </p>
+                    <p class="text-lg sm:text-xl text-gray-800 leading-relaxed">
+                        学校の雰囲気を肌で感じ、授業や部活動を体験し、
+                        先輩たちと直接話せるチャンスです。
+                        皆さんの参加を心よりお待ちしています！
+                    </p>
+                </div>
+                <!-- 小さい写真挿入箇所 -->
+                <img src="https://placehold.co/128x128/d8b4fe/f9a8d4?text=写真" alt="オープンスクールの様子" class="w-32 h-32 rounded-full object-cover shadow-lg">
+            </div>
+
+            <a href="#" class="inline-block bg-gradient-to-r from-pink-400 to-purple-400 text-white text-lg sm:text-2xl font-bold py-4 px-10 rounded-full hover:from-pink-500 hover:to-purple-500 transform hover:scale-105 transition-all duration-300 shadow-lg animate-bounce-subtle">
+                参加申し込みはこちら
+            </a>
+
+            <div class="mt-8 text-left">
+                <h2 class="text-2xl sm:text-3xl font-bold text-gradient bg-gradient-to-r from-purple-500 to-pink-500 mb-4 border-b-4 border-purple-300 pb-2">イベント詳細</h2>
+                <div class="space-y-6">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <span class="text-purple-600 text-2xl font-bold mb-2 sm:mb-0 sm:mr-4">日時:</span>
+                        <p class="text-lg text-gray-700">2025年10月4日（土） 9:00〜12:00</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <span class="text-purple-600 text-2xl font-bold mb-2 sm:mb-0 sm:mr-4">場所:</span>
+                        <p class="text-lg text-gray-700">浜田高校 校舎</p>
+                    </div>
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center bg-gray-50 p-6 rounded-xl shadow-sm">
+                        <span class="text-purple-600 text-2xl font-bold mb-2 sm:mb-0 sm:mr-4">対象:</span>
+                        <p class="text-lg text-gray-700">中学3年生と保護者</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8 text-left">
+                <h2 class="text-2xl sm:text-3xl font-bold text-gradient bg-gradient-to-r from-pink-500 to-purple-500 mb-4 border-b-4 border-pink-300 pb-2">体験プログラム</h2>
+                <ul class="list-none space-y-4 text-gray-700 text-lg">
+                    <li class="flex items-center space-x-4">
+                        <span class="text-4xl w-16 h-16 flex items-center justify-center bg-pink-200 rounded-full shadow-md">📚</span>
+                        <p>授業体験：高校の授業を少しだけ体験してみよう！</p>
+                    </li>
+                    <li class="flex items-center space-x-4">
+                        <span class="text-4xl w-16 h-16 flex items-center justify-center bg-purple-200 rounded-full shadow-md">🏀</span>
+                        <p>部活動見学：先輩たちが活躍する姿を間近で見学！</p>
+                    </li>
+                    <li class="flex items-center space-x-4">
+                        <span class="text-4xl w-16 h-16 flex items-center justify-center bg-blue-200 rounded-full shadow-md">🤝</span>
+                        <p>在校生との交流会：気になることを気軽に質問しよう！</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
